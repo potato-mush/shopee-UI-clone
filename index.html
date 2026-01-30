@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee</title>
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <nav class="top-nav bg-shopee text-white py-1">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <ul class="list-inline mb-0 small">
+                        <li class="list-inline-item"><a href="#">Seller Centre</a></li>
+                        <li class="list-inline-item">|</li>
+                        <li class="list-inline-item"><a href="#">Start Selling</a></li>
+                        <li class="list-inline-item">|</li>
+                        <li class="list-inline-item"><a href="#">Download</a></li>
+                        <li class="list-inline-item">|</li>
+                        <li class="list-inline-item"><a href="#">Follow us on</a></li>
+                        <li class="list-inline-item"><a href="#"><i class="fab fa-facebook"></i></a></li>
+                        <li class="list-inline-item"><a href="#"><i class="fab fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 text-md-right">
+                    <ul class="list-inline mb-0 small">
+                        <li class="list-inline-item"><a href="#"><i class="fas fa-bell"></i> Notifications</a></li>
+                        <li class="list-inline-item"><a href="#"><i class="fas fa-question-circle"></i> Help</a></li>
+                        <li class="list-inline-item"><a href="#"><i class="fas fa-globe"></i> English</a></li>
+                        <li class="list-inline-item"><a href="#">Sign Up</a></li>
+                        <li class="list-inline-item">|</li>
+                        <li class="list-inline-item"><a href="#">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="main-header bg-gradient-shopee py-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-2">
+                    <div class="logo d-flex align-items-center">
+                        <img src="assets/logo.png" alt="Shopee Logo">
+                        <span class="text-white font-weight-bold ml-2" style="font-size: 24px;">Shopee</span>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <div class="search-bar position-relative">
+                        <input type="text" class="form-control rounded-sm border-0" placeholder="Search in Shopee">
+                        <button class="btn btn-search position-absolute"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+                <div class="col-md-2 text-right">
+                    <a href="#" class="cart-icon text-white position-relative" style="font-size: 24px;">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge badge-pill badge-light position-absolute" style="top: -5px; right: -10px; font-size: 10px;">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="banner-section bg-white py-3 my-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <div id="mainCarousel" class="carousel slide rounded overflow-hidden" data-ride="carousel" style="height: 320px;">
+                        <div class="carousel-inner h-100">
+                            <div class="carousel-item active h-100">
+                                <img src="assets/banners/banner1.jpg" class="d-block w-100 h-100" style="object-fit: cover;" alt="Banner 1">
+                            </div>
+                            <div class="carousel-item h-100">
+                                <img src="assets/banners/banner2.jpg" class="d-block w-100 h-100" style="object-fit: cover;" alt="Banner 2">
+                            </div>
+                            <div class="carousel-item h-100">
+                                <img src="assets/banners/banner3.jpg" class="d-block w-100 h-100" style="object-fit: cover;" alt="Banner 3">
+                            </div>
+                        </div>
+                        <a class="carousel-control-prev" href="#mainCarousel" role="button" data-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#mainCarousel" role="button" data-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="side-banner mb-2 rounded overflow-hidden" style="height: 156px;">
+                        <img src="assets/banners/banner4.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="Side Banner 1">
+                    </div>
+                    <div class="side-banner rounded overflow-hidden" style="height: 156px;">
+                        <img src="assets/banners/banner5.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="Side Banner 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories-section bg-white py-3 mt-3">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Shopee Mart</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Flash Deals</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-ticket-alt"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Voucher & Cashback</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Insta-Buy</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Shopee Coins</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Shopee Pay Later</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Free Shipping & Voucher</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Intl. Products</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-headphones"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Shopee Live</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item p-2">
+                        <div class="category-icon mx-auto mb-2">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <p class="mb-0 small text-dark">Shopee Business</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-categories bg-white py-3 mt-3">
+        <div class="container">
+            <h5 class="text-muted small mb-3 pl-3">CATEGORIES</h5>
+            <div class="row text-center">
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category1.jpg" class="img-fluid" alt="Men's Apparel">
+                        <p>Men's Apparel</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category2.jpg" class="img-fluid" alt="Mobile & Accessories">
+                        <p>Mobile & Accessories</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category3.jpg" class="img-fluid" alt="Shoes & Accessories">
+                        <p>Shoes & Accessories</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category4.jpg" class="img-fluid" alt="Home Improvement">
+                        <p>Home Improvement</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category6.jpg" class="img-fluid" alt="Baby & Kids">
+                        <p>Baby & Kids</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category7.jpg" class="img-fluid" alt="Men & Dining">
+                        <p>Men & Dining</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category8.jpg" class="img-fluid" alt="Games">
+                        <p>Games</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category9.jpg" class="img-fluid" alt="Toys, Games & Collectibles">
+                        <p>Toys, Games</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category10.jpg" class="img-fluid" alt="Watches, Bags">
+                        <p>Watches, Bags</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category11.jpg" class="img-fluid" alt="Beauty">
+                        <p>Beauty</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category12.jpg" class="img-fluid" alt="Women Apparel">
+                        <p>Women Apparel</p>
+                    </div>
+                </div>
+                <div class="col-md-1 col-6">
+                    <div class="product-category">
+                        <img src="assets/categories/category13.jpg" class="img-fluid" alt="Laptop">
+                        <p>Laptop</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="shopee-mall bg-white py-3 mt-3">
+        <div class="container">
+            <div class="section-header d-flex align-items-center justify-content-between mb-3 px-3">
+                <h4 class="text-shopee mb-0">SHOPEE MALL</h4>
+                <div class="mall-tags">
+                    <span class="badge badge-light text-muted font-weight-normal mr-2"><i class="fas fa-check-circle"></i> 100% Authentic</span>
+                    <span class="badge badge-light text-muted font-weight-normal mr-2"><i class="fas fa-undo"></i> 7-Day Return</span>
+                    <span class="badge badge-light text-muted font-weight-normal"><i class="fas fa-shipping-fast"></i> Guaranteed Delivery</span>
+                </div>
+                <a href="#" class="see-all text-shopee small">See All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="promo-card mb-3">
+                        <img src="assets/banners/promo-banner.jpg" class="img-fluid rounded" alt="Promo">
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="row">
+                        <div class="col-md-3 col-6">
+                            <div class="brand-item bg-white border rounded p-2 mb-3 text-center">
+                                <img src="assets/brands/lux.jpeg" class="img-fluid rounded mb-2" style="height: 120px; object-fit: cover; width: 100%;" alt="Lux">
+                                <button class="btn btn-shop-now btn-sm w-100">SHOP NOW</button>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="brand-item bg-white border rounded p-2 mb-3 text-center">
+                                <img src="assets/brands/S&R.jpg" class="img-fluid rounded mb-2" style="height: 120px; object-fit: cover; width: 100%;" alt="S&R">
+                                <button class="btn btn-shop-now btn-sm w-100">SHOP NOW</button>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="brand-item bg-white border rounded p-2 mb-3 text-center">
+                                <img src="assets/brands/uni-love.jpg" class="img-fluid rounded mb-2" style="height: 120px; object-fit: cover; width: 100%;" alt="Uni-Love">
+                                <button class="btn btn-shop-now btn-sm w-100">SHOP NOW</button>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="brand-item bg-white border rounded p-2 mb-3 text-center">
+                                <img src="assets/brands/watsons.jpg" class="img-fluid rounded mb-2" style="height: 120px; object-fit: cover; width: 100%;" alt="Watsons">
+                                <button class="btn btn-shop-now btn-sm w-100">SHOP NOW</button>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="brand-item bg-white border rounded p-2 mb-3 text-center">
+                                <img src="assets/brands/lovito.jpg" class="img-fluid rounded mb-2" style="height: 120px; object-fit: cover; width: 100%;" alt="Lovito">
+                                <button class="btn btn-shop-now btn-sm w-100">SHOP NOW</button>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="brand-item bg-white border rounded p-2 mb-3 text-center">
+                                <img src="assets/brands/nestle.jpg" class="img-fluid rounded mb-2" style="height: 120px; object-fit: cover; width: 100%;" alt="Nestle">
+                                <button class="btn btn-shop-now btn-sm w-100">SHOP NOW</button>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="brand-item bg-white border rounded p-2 mb-3 text-center">
+                                <img src="assets/brands/alaska.jpg" class="img-fluid rounded mb-2" style="height: 120px; object-fit: cover; width: 100%;" alt="Alaska">
+                                <button class="btn btn-shop-now btn-sm w-100">SHOP NOW</button>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="brand-item bg-white border rounded p-2 mb-3 text-center">
+                                <img src="assets/brands/ikea.jpg" class="img-fluid rounded mb-2" style="height: 120px; object-fit: cover; width: 100%;" alt="IKEA">
+                                <button class="btn btn-shop-now btn-sm w-100">SHOP NOW</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="top-products bg-white py-3 mt-3">
+        <div class="container">
+            <div class="section-header d-flex align-items-center justify-content-between mb-3 px-3">
+                <h4 class="text-shopee mb-0">TOP PRODUCTS</h4>
+                <a href="#" class="see-all text-shopee small">See All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="row">
+                <div class="col-md-2 col-6">
+                    <div class="product-card bg-white border rounded p-2 mb-3 position-relative">
+                        <div class="product-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 10px;">50%</div>
+                        <img src="assets/products/condom.jpg" class="img-fluid rounded mb-2" style="height: 180px; object-fit: cover; width: 100%;" alt="Product 1">
+                        <h6 class="small text-dark mb-0">Condoms</h6>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="product-card bg-white border rounded p-2 mb-3 position-relative">
+                        <div class="product-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 10px;">35%</div>
+                        <img src="assets/products/usb-hub.jpeg" class="img-fluid rounded mb-2" style="height: 180px; object-fit: cover; width: 100%;" alt="Product 2">
+                        <h6 class="small text-dark mb-0">USB Hub</h6>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="product-card bg-white border rounded p-2 mb-3 position-relative">
+                        <div class="product-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 10px;">40%</div>
+                        <img src="assets/products/bedsheet.jpeg" class="img-fluid rounded mb-2" style="height: 180px; object-fit: cover; width: 100%;" alt="Product 3">
+                        <h6 class="small text-dark mb-0">Cotton Bed Sheet</h6>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="product-card bg-white border rounded p-2 mb-3 position-relative">
+                        <div class="product-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 10px;">45%</div>
+                        <img src="assets/products/bike-chain.jpg" class="img-fluid rounded mb-2" style="height: 180px; object-fit: cover; width: 100%;" alt="Product 4">
+                        <h6 class="small text-dark mb-0">Bike Chain</h6>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="product-card bg-white border rounded p-2 mb-3 position-relative">
+                        <div class="product-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 10px;">60%</div>
+                        <img src="assets/products/charging-hub.jpg" class="img-fluid rounded mb-2" style="height: 180px; object-fit: cover; width: 100%;" alt="Product 5">
+                        <h6 class="small text-dark mb-0">Charging USB Hub</h6>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="product-card bg-white border rounded p-2 mb-3 position-relative">
+                        <div class="product-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 10px;">30%</div>
+                        <img src="assets/products/powerbank.jpg" class="img-fluid rounded mb-2" style="height: 180px; object-fit: cover; width: 100%;" alt="Product 6">
+                        <h6 class="small text-dark mb-0">Powerbank</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="daily-discover bg-white py-3 mt-3 mb-3">
+        <div class="container">
+            <div class="section-header d-flex align-items-center justify-content-between mb-3 px-3">
+                <h4 class="text-shopee mb-0">DAILY DISCOVER</h4>
+            </div>
+            <div class="row">
+                <div class="col-md-2 col-6">
+                    <div class="discover-card bg-white border rounded mb-3 position-relative overflow-hidden">
+                        <div class="discount-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 0;">62% OFF</div>
+                        <img src="assets/products/camera.jpg" class="img-fluid" style="height: 180px; object-fit: cover; width: 100%;" alt="Camera">
+                        <div class="product-info p-2">
+                            <p class="product-name small text-dark mb-1" style="height: 35px; overflow: hidden;">Webcam Camera</p>
+                            <p class="product-price text-shopee font-weight-bold mb-0">₱199</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="discover-card bg-white border rounded mb-3 position-relative overflow-hidden">
+                        <div class="discount-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 0;">48% OFF</div>
+                        <img src="assets/products/cable.jpg" class="img-fluid" style="height: 180px; object-fit: cover; width: 100%;" alt="Cable">
+                        <div class="product-info p-2">
+                            <p class="product-name small text-dark mb-1" style="height: 35px; overflow: hidden;">USB Cable</p>
+                            <p class="product-price text-shopee font-weight-bold mb-0">₱89</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="discover-card bg-white border rounded mb-3 position-relative overflow-hidden">
+                        <div class="discount-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 0;">55% OFF</div>
+                        <img src="assets/products/mouse.jpg" class="img-fluid" style="height: 180px; object-fit: cover; width: 100%;" alt="Mouse">
+                        <div class="product-info p-2">
+                            <p class="product-name small text-dark mb-1" style="height: 35px; overflow: hidden;">Wireless Gaming Mouse</p>
+                            <p class="product-price text-shopee font-weight-bold mb-0">₱399</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="discover-card bg-white border rounded mb-3 position-relative overflow-hidden">
+                        <div class="discount-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 0;">40% OFF</div>
+                        <img src="assets/products/sofa.jpg" class="img-fluid" style="height: 180px; object-fit: cover; width: 100%;" alt="Sofa">
+                        <div class="product-info p-2">
+                            <p class="product-name small text-dark mb-1" style="height: 35px; overflow: hidden;">Computer Sofa</p>
+                            <p class="product-price text-shopee font-weight-bold mb-0">₱2,999</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="discover-card bg-white border rounded mb-3 position-relative overflow-hidden">
+                        <div class="discount-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 0;">35% OFF</div>
+                        <img src="assets/products/shirt.jpg" class="img-fluid" style="height: 180px; object-fit: cover; width: 100%;" alt="Shirt">
+                        <div class="product-info p-2">
+                            <p class="product-name small text-dark mb-1" style="height: 35px; overflow: hidden;">Heating Shirt Anti-Odor</p>
+                            <p class="product-price text-shopee font-weight-bold mb-0">₱299</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="discover-card bg-white border rounded mb-3 position-relative overflow-hidden">
+                        <div class="discount-badge position-absolute badge bg-warning text-shopee" style="top: 10px; right: 0;">50% OFF</div>
+                        <img src="assets/products/book.jpg" class="img-fluid" style="height: 180px; object-fit: cover; width: 100%;" alt="Book">
+                        <div class="product-info p-2">
+                            <p class="product-name small text-dark mb-1" style="height: 35px; overflow: hidden;">Personal Baking Book</p>
+                            <p class="product-price text-shopee font-weight-bold mb-0">₱149</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-gradient-shopee text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <h6 class="small font-weight-bold mb-3">CUSTOMER SERVICE</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Help Centre</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">How to Buy</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Shipping</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Product Policies</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">How to Return</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="small font-weight-bold mb-3">ABOUT SHOPEE</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 small">About Us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Shopee Blog</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Shopee Careers</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Shopee Policies</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="small font-weight-bold mb-3">PAYMENT</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 small">COD</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Credit Card</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Bank Transfer</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small">Shopee Pay</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="small font-weight-bold mb-3">FOLLOW US</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 small"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 small"><i class="fab fa-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="small font-weight-bold mb-3">SHOPEE APP DOWNLOAD</h6>
+                    <div class="app-download">
+                        <img src="assets/footer/qr-code.jpg" class="img-fluid rounded" style="width: 100px; height: 100px; object-fit: cover;" alt="QR Code">
+                        <div>
+                            <img src="assets/footer/appstore.jpg" class="img-fluid mb-2 rounded" style="width: 120px; height: 40px; object-fit: cover;" alt="App Store">
+                            <img src="assets/footer/playstore.jpg" class="img-fluid rounded" style="width: 120px; height: 40px; object-fit: cover;" alt="Google Play">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-white">
+            <div class="footer-bottom text-center pt-3">
+                <div class="footer-brand mb-3">
+                    <p class="small">Design by Shena Reyes</p>
+                    <div class="social-icons">
+                        <a href="#" class="bg-white text-shopee rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 35px; height: 35px;"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="bg-white text-shopee rounded-circle d-inline-flex align-items-center justify-content-center mx-2" style="width: 35px; height: 35px;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="bg-white text-shopee rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 35px; height: 35px;"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="chat-button position-fixed bg-shopee text-white rounded-pill shadow px-4 py-2 small" style="bottom: 20px; right: 20px; cursor: pointer; z-index: 1000;">
+        <i class="fas fa-comments mr-2"></i> Chat
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
